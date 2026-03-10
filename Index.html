@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asep Digital</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:#000;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#00ffc3;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:45px;
+background:linear-gradient(90deg,#00ffc3,#00aaff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:15px;
+color:#aaa;
+max-width:500px;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#00ffc3,#00aaff);
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+background:#141414;
+padding:25px;
+margin:15px;
+border-radius:15px;
+width:260px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00ffc3;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#000;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Asep Digital</div>
+<nav>
+<a href="#">Home</a>
+<a href="#">Project</a>
+<a href="#">About</a>
+</nav>
+</header>
+
+<div class="hero">
+
+<h1>Welcome To My Website</h1>
+<p>Membangun website modern langsung dari HP menggunakan Acode dan GitHub.</p>
+
+<button class="btn" onclick="alert('Selamat datang di website Asep!')">
+Mulai
+</button>
+
+</div>
+
+<section class="section">
+
+<h2>Project Saya</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Website GitHub</h3>
+<p>Hosting gratis menggunakan GitHub Pages.</p>
+</div>
+
+<div class="card">
+<h3>Aplikasi GPS</h3>
+<p>Membuat aplikasi peta seperti Google Maps.</p>
+</div>
+
+<div class="card">
+<h3>Web Design</h3>
+<p>Membuat tampilan modern dan responsive.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Asep Digital
+</footer>
+
+</body>
+</html>
